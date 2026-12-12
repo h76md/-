@@ -1,7 +1,5 @@
 # wedding-invitation-2026
 
-> **مسودة جاهزة للتطبيق:** أُعدّ هذا الشرح من ملفات المشروع. التطبيق داخل المستودع الأصلي ما زال معلّقًا.
-
 لوحة عربية لإدارة دخول ضيوف حفل زفاف. الصفحة الحالية في [index.html](https://github.com/h76md/wedding-invitation-2026/blob/main/index.html) مخصصة للمنظّم وتستخدم Firebase Authentication وCloud Firestore.
 
 ## الوظائف الموجودة في الكود
@@ -17,8 +15,8 @@
 | الملف | الغرض |
 |---|---|
 | [index.html](https://github.com/h76md/wedding-invitation-2026/blob/main/index.html) | لوحة المنظّم والتنسيق ومنطق تسجيل الدخول وفحص التذاكر |
-| `README.md` المقترح | توثيق النسخة الحالية |
-| [admin-guide.html](https://github.com/h76md/wedding-invitation-2026/blob/main/admin-guide.html) | دليل نسخة سابقة يحتاج إلى تنبيه واضح إلى اختلافه عن لوحة المنظّم الحالية |
+| `README.md` | توثيق النسخة الحالية |
+| [admin-guide.html](https://github.com/h76md/wedding-invitation-2026/blob/main/admin-guide.html) | دليل نسخة سابقة يتضمن تنبيهًا إلى اختلافه عن لوحة المنظّم الحالية |
 
 تعليمات `const CONFIG` وتوليد الدعوات الموجودة في الدليل السابق لا تنطبق على `index.html` الحالي.
 

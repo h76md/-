@@ -1,71 +1,89 @@
 {
   "prepared_on": "2026-12-12",
-  "status": "prepared_not_applied_to_target_repositories",
+  "applied_on": "2026-12-12",
+  "status": "applied_and_verified",
   "source_account": "h76md",
-  "readme_draft_notice": "> **مسودة جاهزة للتطبيق:** أُعدّ هذا الشرح من ملفات المشروع. التطبيق داخل المستودع الأصلي ما زال معلّقًا.",
   "files": [
     {
       "repository_full_name": "h76md/glass-invoice",
       "target_path": "README.md",
-      "source_sha": null,
-      "prepared_path": "drafts/glass-invoice/README.md",
-      "action": "create"
+      "prepared_source_sha": null,
+      "archived_copy_path": "drafts/glass-invoice/README.md",
+      "action": "create",
+      "applied_commit": "9f05b596a11c2e5ad81d170ab919dd33c9bf765b",
+      "applied_blob_sha": "7f825e016af490645e311bb152c2f00b1df4ab45"
     },
     {
       "repository_full_name": "h76md/Secure-Programming-Project",
       "target_path": "README.md",
-      "source_sha": "7645940aaf3349b070b18b61ef950dd9c5b64638",
-      "prepared_path": "drafts/Secure-Programming-Project/README.md",
-      "action": "update"
+      "prepared_source_sha": "7645940aaf3349b070b18b61ef950dd9c5b64638",
+      "archived_copy_path": "drafts/Secure-Programming-Project/README.md",
+      "action": "update",
+      "applied_commit": "61b941c9a90561ed7f1586598d4f9e23c19f3eee",
+      "applied_blob_sha": "455609d0fd8188d3e214e5708238104e2abf6455"
     },
     {
       "repository_full_name": "h76md/hmmd1",
       "target_path": "README.md",
-      "source_sha": "8c9cea7c28d4a1907d019389ebe6afc206acf583",
-      "prepared_path": "drafts/hmmd1/README.md",
-      "action": "update"
+      "prepared_source_sha": "8c9cea7c28d4a1907d019389ebe6afc206acf583",
+      "archived_copy_path": "drafts/hmmd1/README.md",
+      "action": "update",
+      "applied_commit": "37f6067330c4d09b8d8a20072df97f547c7cfae4",
+      "applied_blob_sha": "2d79e3d82bc43a73faab95702be5df8db3be6d65"
     },
     {
       "repository_full_name": "h76md/mh",
       "target_path": "README.md",
-      "source_sha": "44e5f5c33abe4393ce32aabe78a0a0f7e62fad87",
-      "prepared_path": "drafts/mh/README.md",
-      "action": "update"
+      "prepared_source_sha": "44e5f5c33abe4393ce32aabe78a0a0f7e62fad87",
+      "archived_copy_path": "drafts/mh/README.md",
+      "action": "update",
+      "applied_commit": "be6e80cf92e12593e165e855552a0201c2e8e837",
+      "applied_blob_sha": "2d615ca30c5964798e3867a89d4ea51e5d6fdf25"
     },
     {
       "repository_full_name": "h76md/my-cv-site",
       "target_path": "README.md",
-      "source_sha": null,
-      "prepared_path": "drafts/my-cv-site/README.md",
-      "action": "create"
+      "prepared_source_sha": null,
+      "archived_copy_path": "drafts/my-cv-site/README.md",
+      "action": "create",
+      "applied_commit": "289f78520ed143ba8e3b89991cb87ee746ba233c",
+      "applied_blob_sha": "8de7f3c48efca345e63cb4329722fe59f2351562"
     },
     {
       "repository_full_name": "h76md/Al-Qanfa",
       "target_path": "README.md",
-      "source_sha": null,
-      "prepared_path": "drafts/Al-Qanfa/README.md",
-      "action": "create"
+      "prepared_source_sha": null,
+      "archived_copy_path": "drafts/Al-Qanfa/README.md",
+      "action": "create",
+      "applied_commit": "68761ebd7a17c71fe154bbaa325c1486ce0bc985",
+      "applied_blob_sha": "866aeed0672bc7db88fa191b763822ee2bd1e1b2"
     },
     {
       "repository_full_name": "h76md/nar-dukhan-menu",
       "target_path": "README.md",
-      "source_sha": null,
-      "prepared_path": "drafts/nar-dukhan-menu/README.md",
-      "action": "create"
+      "prepared_source_sha": null,
+      "archived_copy_path": "drafts/nar-dukhan-menu/README.md",
+      "action": "create",
+      "applied_commit": "c602f78e81e8cb0ba08d5e8984340b049cda0e36",
+      "applied_blob_sha": "6d22adeb27ec21cc1d86b7002c461b1392166b15"
     },
     {
       "repository_full_name": "h76md/wedding-invitation-2026",
       "target_path": "README.md",
-      "source_sha": "ee1f7e88dbe05b8e82e48a55a170c4fd265cbb84",
-      "prepared_path": "drafts/wedding-invitation-2026/README.md",
-      "action": "update"
+      "prepared_source_sha": "ee1f7e88dbe05b8e82e48a55a170c4fd265cbb84",
+      "archived_copy_path": "drafts/wedding-invitation-2026/README.md",
+      "action": "update",
+      "applied_commit": "ba3dd5be2050058f22e77df2987a73e6d2c9f4c4",
+      "applied_blob_sha": "cd985169a88705e854f46612aa2cc969d218911b"
     },
     {
       "repository_full_name": "h76md/wedding-invitation-2026",
       "target_path": "admin-guide.html",
-      "source_sha": "fd638aa9df821653c0123413d3aa2216e7a19e59",
-      "prepared_path": "drafts/wedding-invitation-2026/admin-guide.html",
-      "action": "update"
+      "prepared_source_sha": "fd638aa9df821653c0123413d3aa2216e7a19e59",
+      "archived_copy_path": "drafts/wedding-invitation-2026/admin-guide.html",
+      "action": "update",
+      "applied_commit": "ba3dd5be2050058f22e77df2987a73e6d2c9f4c4",
+      "applied_blob_sha": "db0cd464b9c68d5f615bc698d181242d0e4530e1"
     }
   ]
 }

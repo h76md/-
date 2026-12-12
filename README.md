@@ -1,25 +1,25 @@
-# دليل المشاريع — h76md
+# دليل المشاريع العامة — h76md
 
-فهرس مستودعات الحساب، مرتّب حسب محتوى كل مشروع، مع شروحات توضّح الملفات وطريقة المعاينة أو التشغيل.
+فهرس المستودعات العامة، مرتب حسب المحتوى الفعلي لكل مشروع. روابط README تفتح ملفات التعريف المطبّقة داخل المشاريع.
 
-آخر مراجعة: **12 ديسمبر 2026**. شروحات المشاريع مرتبطة أدناه بوصفها مسودات جاهزة للتطبيق في مستودعاتها الأصلية.
+آخر تحديث: **12 ديسمبر 2026**.
 
 ## مواقع وتطبيقات
 
-| المشروع | الاستخدام | الشرح المجهّز |
+| المشروع | الاستخدام | التوثيق |
 |---|---|---|
-| [my-cv-site](https://github.com/h76md/my-cv-site) | الموقع الشخصي ومعرض الأعمال في الأمن السيبراني | [التعريف والمعاينة](drafts/my-cv-site/README.md) |
-| [Al-Qanfa](https://github.com/h76md/Al-Qanfa) | صفحة تعريفية عربية لفريق أمن معلومات | [التعريف والتخصيص](drafts/Al-Qanfa/README.md) |
-| [glass-invoice](https://github.com/h76md/glass-invoice) | GlassCut IQ: تخطيط قص الزجاج وتوزيع القطع على الألواح | [الوظائف والتشغيل](drafts/glass-invoice/README.md) |
-| [nar-dukhan-menu](https://github.com/h76md/nar-dukhan-menu) | قائمة طعام وسلة طلبات وتجهيز رسالة الطلب عبر WhatsApp | [القائمة وحفظ البيانات](drafts/nar-dukhan-menu/README.md) |
-| [wedding-invitation-2026](https://github.com/h76md/wedding-invitation-2026) | لوحة المنظّم لتسجيل الدخول وفحص تذاكر الحضور باستخدام Firebase | [توثيق النسخة الحالية](drafts/wedding-invitation-2026/README.md) |
+| [my-cv-site](https://github.com/h76md/my-cv-site) | الموقع الشخصي ومعرض الأعمال في الأمن السيبراني | [README](https://github.com/h76md/my-cv-site/blob/main/README.md) |
+| [Al-Qanfa](https://github.com/h76md/Al-Qanfa) | صفحة تعريفية عربية لفريق أمن معلومات | [README](https://github.com/h76md/Al-Qanfa/blob/main/README.md) |
+| [glass-invoice](https://github.com/h76md/glass-invoice) | GlassCut IQ: تخطيط قص الزجاج وتوزيع القطع على الألواح | [README](https://github.com/h76md/glass-invoice/blob/main/README.md) |
+| [nar-dukhan-menu](https://github.com/h76md/nar-dukhan-menu) | قائمة طعام وسلة طلبات وتجهيز رسالة الطلب عبر WhatsApp | [README](https://github.com/h76md/nar-dukhan-menu/blob/main/README.md) |
+| [wedding-invitation-2026](https://github.com/h76md/wedding-invitation-2026) | لوحة المنظّم لتسجيل الدخول وفحص تذاكر الحضور باستخدام Firebase | [README](https://github.com/h76md/wedding-invitation-2026/blob/main/README.md) |
 
 ## تعلّم وتجارب برمجية
 
-| المشروع | المحتوى | الشرح المجهّز |
+| المشروع | المحتوى | التوثيق |
 |---|---|---|
-| [Secure-Programming-Project](https://github.com/h76md/Secure-Programming-Project) | تجربة Python لمراقبة ملف طُعم وتسجيل تغيّر وقت الوصول إليه | [النسختان وحدود المراقبة](drafts/Secure-Programming-Project/README.md) |
-| [mh](https://github.com/h76md/mh) | صفحات تعرض أمثلة Python للمصادقة والشبكات العصبية | [عرض الأمثلة واستخدامها](drafts/mh/README.md) |
+| [Secure-Programming-Project](https://github.com/h76md/Secure-Programming-Project) | تجربة Python لمراقبة ملف طُعم وتسجيل تغيّر وقت الوصول إليه | [README](https://github.com/h76md/Secure-Programming-Project/blob/main/README.md) |
+| [mh](https://github.com/h76md/mh) | صفحات تعرض أمثلة Python للمصادقة والشبكات العصبية | [README](https://github.com/h76md/mh/blob/main/README.md) |
 
 ## مراجع تعليمية
 
@@ -31,17 +31,17 @@
 
 | المستودع | دوره |
 |---|---|
-| [hmmd1](https://github.com/h76md/hmmd1) | قالب نبذة شخصية؛ [صيغة مرتّبة لروابط الحساب](drafts/hmmd1/README.md) |
-| [-](https://github.com/h76md/-) | دليل المستودعات الذي تقرأه الآن |
+| [hmmd1](https://github.com/h76md/hmmd1) | نبذة الحساب وروابط المشاريع |
+| [-](https://github.com/h76md/-) | دليل المستودعات العامة الذي تقرأه الآن |
 
-## التوثيق الجاهز للتطبيق
+## سجل التوثيق
 
-يحتوي [مجلد المسودات](drafts/README.md) على ثمانية ملفات README، وأيضًا تعديل مقترح لدليل الدعوات القديم. تتضمن صفحة المسودات مسار كل ملف والمستودع المستهدف.
+طُبّقت ملفات README في ثمانية مستودعات، مع تحديث دليل الدعوات السابق. يحتوي [سجل التطبيق](drafts/README.md) على روابط الملفات والتعديلات المحفوظة، ونسخة من التوثيق وقت التطبيق.
 
 ## المحافظة على التنظيم
 
 - لكل مشروع مستقل مستودع خاص وREADME يوضح الغرض، الملفات المهمة، وطريقة المعاينة أو التشغيل.
-- حدّث هذا الفهرس عند إضافة مشروع أو تغيير استخدامه.
+- حدّث هذا الفهرس عند إضافة مشروع عام أو تغيير استخدامه.
 - ميّز النسخ المتفرعة والمراجع التعليمية عن المشاريع التي تطورها.
 - أضف رابط النسخة المنشورة إلى README بعد التحقق منه.
 - خزّن بيانات الاعتماد وإعداداتك الخاصة خارج الملفات المتتبعة في Git.
