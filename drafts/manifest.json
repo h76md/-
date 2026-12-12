@@ -1,0 +1,71 @@
+{
+  "prepared_on": "2026-12-12",
+  "status": "prepared_not_applied_to_target_repositories",
+  "source_account": "h76md",
+  "readme_draft_notice": "> **مسودة جاهزة للتطبيق:** أُعدّ هذا الشرح من ملفات المشروع. التطبيق داخل المستودع الأصلي ما زال معلّقًا.",
+  "files": [
+    {
+      "repository_full_name": "h76md/glass-invoice",
+      "target_path": "README.md",
+      "source_sha": null,
+      "prepared_path": "drafts/glass-invoice/README.md",
+      "action": "create"
+    },
+    {
+      "repository_full_name": "h76md/Secure-Programming-Project",
+      "target_path": "README.md",
+      "source_sha": "7645940aaf3349b070b18b61ef950dd9c5b64638",
+      "prepared_path": "drafts/Secure-Programming-Project/README.md",
+      "action": "update"
+    },
+    {
+      "repository_full_name": "h76md/hmmd1",
+      "target_path": "README.md",
+      "source_sha": "8c9cea7c28d4a1907d019389ebe6afc206acf583",
+      "prepared_path": "drafts/hmmd1/README.md",
+      "action": "update"
+    },
+    {
+      "repository_full_name": "h76md/mh",
+      "target_path": "README.md",
+      "source_sha": "44e5f5c33abe4393ce32aabe78a0a0f7e62fad87",
+      "prepared_path": "drafts/mh/README.md",
+      "action": "update"
+    },
+    {
+      "repository_full_name": "h76md/my-cv-site",
+      "target_path": "README.md",
+      "source_sha": null,
+      "prepared_path": "drafts/my-cv-site/README.md",
+      "action": "create"
+    },
+    {
+      "repository_full_name": "h76md/Al-Qanfa",
+      "target_path": "README.md",
+      "source_sha": null,
+      "prepared_path": "drafts/Al-Qanfa/README.md",
+      "action": "create"
+    },
+    {
+      "repository_full_name": "h76md/nar-dukhan-menu",
+      "target_path": "README.md",
+      "source_sha": null,
+      "prepared_path": "drafts/nar-dukhan-menu/README.md",
+      "action": "create"
+    },
+    {
+      "repository_full_name": "h76md/wedding-invitation-2026",
+      "target_path": "README.md",
+      "source_sha": "ee1f7e88dbe05b8e82e48a55a170c4fd265cbb84",
+      "prepared_path": "drafts/wedding-invitation-2026/README.md",
+      "action": "update"
+    },
+    {
+      "repository_full_name": "h76md/wedding-invitation-2026",
+      "target_path": "admin-guide.html",
+      "source_sha": "fd638aa9df821653c0123413d3aa2216e7a19e59",
+      "prepared_path": "drafts/wedding-invitation-2026/admin-guide.html",
+      "action": "update"
+    }
+  ]
+}

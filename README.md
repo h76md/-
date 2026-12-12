@@ -1,25 +1,25 @@
 # دليل المشاريع — h76md
 
-فهرس مستودعات الحساب، مرتب حسب محتوى كل مشروع. افتح رابط المشروع للاطلاع على ملفاته وطريقة معاينته أو تشغيله.
+فهرس مستودعات الحساب، مرتّب حسب محتوى كل مشروع، مع شروحات توضّح الملفات وطريقة المعاينة أو التشغيل.
 
-آخر مراجعة: **12 ديسمبر 2026**.
+آخر مراجعة: **12 ديسمبر 2026**. شروحات المشاريع مرتبطة أدناه بوصفها مسودات جاهزة للتطبيق في مستودعاتها الأصلية.
 
 ## مواقع وتطبيقات
 
-| المشروع | الاستخدام | التقنية الأساسية |
+| المشروع | الاستخدام | الشرح المجهّز |
 |---|---|---|
-| [my-cv-site](https://github.com/h76md/my-cv-site) | الموقع الشخصي ومعرض الأعمال في الأمن السيبراني | HTML وCSS وJavaScript |
-| [Al-Qanfa](https://github.com/h76md/Al-Qanfa) | صفحة تعريفية عربية لفريق أمن معلومات | HTML وCSS وJavaScript |
-| [glass-invoice](https://github.com/h76md/glass-invoice) | GlassCut IQ: تخطيط قص الزجاج وتوزيع القطع على الألواح | JavaScript وتخزين محلي في المتصفح |
-| [nar-dukhan-menu](https://github.com/h76md/nar-dukhan-menu) | قائمة طعام وسلة طلبات وتجهيز رسالة الطلب عبر WhatsApp | JavaScript وتخزين محلي في المتصفح |
-| [wedding-invitation-2026](https://github.com/h76md/wedding-invitation-2026) | لوحة المنظّم لتسجيل الدخول وفحص تذاكر الحضور | JavaScript وFirebase Authentication وFirestore |
+| [my-cv-site](https://github.com/h76md/my-cv-site) | الموقع الشخصي ومعرض الأعمال في الأمن السيبراني | [التعريف والمعاينة](drafts/my-cv-site/README.md) |
+| [Al-Qanfa](https://github.com/h76md/Al-Qanfa) | صفحة تعريفية عربية لفريق أمن معلومات | [التعريف والتخصيص](drafts/Al-Qanfa/README.md) |
+| [glass-invoice](https://github.com/h76md/glass-invoice) | GlassCut IQ: تخطيط قص الزجاج وتوزيع القطع على الألواح | [الوظائف والتشغيل](drafts/glass-invoice/README.md) |
+| [nar-dukhan-menu](https://github.com/h76md/nar-dukhan-menu) | قائمة طعام وسلة طلبات وتجهيز رسالة الطلب عبر WhatsApp | [القائمة وحفظ البيانات](drafts/nar-dukhan-menu/README.md) |
+| [wedding-invitation-2026](https://github.com/h76md/wedding-invitation-2026) | لوحة المنظّم لتسجيل الدخول وفحص تذاكر الحضور باستخدام Firebase | [توثيق النسخة الحالية](drafts/wedding-invitation-2026/README.md) |
 
 ## تعلّم وتجارب برمجية
 
-| المشروع | المحتوى | طريقة الاستخدام |
+| المشروع | المحتوى | الشرح المجهّز |
 |---|---|---|
-| [Secure-Programming-Project](https://github.com/h76md/Secure-Programming-Project) | تجربة Python لمراقبة ملف طُعم وتسجيل تغيّر وقت الوصول إليه | راجع متطلبات النسختين وحدود المراقبة في README |
-| [mh](https://github.com/h76md/mh) | صفحات تعرض أمثلة Python للمصادقة والشبكات العصبية | افتح الصفحات وفق تعليمات README؛ تعرض الأمثلة لنسخها |
+| [Secure-Programming-Project](https://github.com/h76md/Secure-Programming-Project) | تجربة Python لمراقبة ملف طُعم وتسجيل تغيّر وقت الوصول إليه | [النسختان وحدود المراقبة](drafts/Secure-Programming-Project/README.md) |
+| [mh](https://github.com/h76md/mh) | صفحات تعرض أمثلة Python للمصادقة والشبكات العصبية | [عرض الأمثلة واستخدامها](drafts/mh/README.md) |
 
 ## مراجع تعليمية
 
@@ -31,8 +31,12 @@
 
 | المستودع | دوره |
 |---|---|
-| [hmmd1](https://github.com/h76md/hmmd1) | نبذة الحساب وروابط المشاريع |
+| [hmmd1](https://github.com/h76md/hmmd1) | قالب نبذة شخصية؛ [صيغة مرتّبة لروابط الحساب](drafts/hmmd1/README.md) |
 | [-](https://github.com/h76md/-) | دليل المستودعات الذي تقرأه الآن |
+
+## التوثيق الجاهز للتطبيق
+
+يحتوي [مجلد المسودات](drafts/README.md) على ثمانية ملفات README، وأيضًا تعديل مقترح لدليل الدعوات القديم. تتضمن صفحة المسودات مسار كل ملف والمستودع المستهدف.
 
 ## المحافظة على التنظيم
 
